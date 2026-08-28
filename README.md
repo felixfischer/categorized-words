@@ -1,3 +1,5 @@
+
+
 # Categorized Words
 
 **Clean list of ~90k english words divided into seven categories. Useful for
@@ -59,7 +61,7 @@ console.log('first noun in list:', words.N[0])
 
 ## Data Format
 
-The module returns an object with keys `['A','C','I','N','P','S','V']`, each
+The module exports an object with keys `['A','C','I','N','P','S','V']`, each
 representing a word class, and having as their value an array containing
 the words in that class. The format looks like this:
 
